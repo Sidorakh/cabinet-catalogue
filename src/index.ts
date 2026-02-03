@@ -80,3 +80,5 @@ app.get('/api/items/:item_id',async(req,res)=>{
 
 
 app.use('/api/media',express.static(path.join(process.cwd(),'/media')));
+
+app.use(express.static(path.join(process.cwd(),'cabinet-frontend/dist')))
